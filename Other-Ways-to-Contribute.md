@@ -3,7 +3,7 @@ We appreciate all kinds of contribution, not just coding.  Some other ways you c
  - Requesting features that makes sense to implement
  - helping us provide translations of the system to more languages (and checking translations that have been done already for correctness).
 
-## [Translation](https://github.com/Muttley/foundryvtt-fallout/wiki/Other-ways-to-contribute#translation)
+## Translation
 
 We use Crowdin as a service to make translation work as simple as possible, and it requires no development experience.
 
