@@ -79,6 +79,8 @@ npm run build:watch
 ```
 This will allow you to make changes to the code within the repository and then just use `F5` to refresh Foundry and pick up the changes for testing.
 
+**NOTE:** Ensure the "Hot-Reload Package Files" FoundryVTT setting is enabled to ensure that changes you make to templates, css or i18n configurations are reflected immediately in FoundryVTT without having to reload.
+
 # Coding Style
 Please use the existing code as a guide, as well as conforming to [Editor Config](https://editorconfig.org) and [ESLint](https://eslint.org) settings included within the repository.
 
