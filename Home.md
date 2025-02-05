@@ -1,7 +1,7 @@
 # Setting up Your Development Environment
 The following software/versions are required for building and testing the system at the current time.
 
- - NodeJS v20.13 
+ - NodeJS v22.x
 
 If you use the Visual Studio Code editor, a number of helpful extensions are recommended (but not required):
 
